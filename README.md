@@ -17,3 +17,8 @@ Single Page Application designed to explore movie catalogs, organize your viewin
 
 * Smooth Animations (AnimeJS):
   Dynamic micro-animations welcome the user as soon as the page loads, making the interface feel more alive.
+
+troubles to:
+- connect scss with css
+- instal correctly the swiper between the different pages
+- include anime.js animations
