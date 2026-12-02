@@ -4,7 +4,7 @@ $card-blue: #1d2a44;
 $card-hover-blue: #2a3b5c;
 $text-dark: #111827;
 $text-light-blue: #cbd5e1;
-$accent-red: #2a3b5c;
+$accent-blue: #2a3b5c;
 
 // Reset et configuration de base
 body, html {
@@ -37,14 +37,14 @@ nav {
         transition: color 0.3s ease;
 
         &:hover {
-            color: $accent-red;
+            color: $accent-blue;
         }
     }
 }
 
 // Boutons génériques
 button {
-    background-color: $accent-red;
+    background-color: $accent-blue;
     color: #ffffff;
     border: none;
     padding: 8px 14px;
